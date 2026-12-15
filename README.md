@@ -1,12 +1,12 @@
 # MsOS
 
-MsOS is a WebOS Portfolio
+[MsOS](https://msdatahub58.github.io/MsOS/) is a WebOS Portfolio
 Written in HTML+Javascript+CSS
 
 
-**MsOS** is a remake of []() created for Hack Club program Cont.d.
+**MsOS** is a remake of [this](https://github.com/NexnBased/LittleOS-Portfolio-WebOS) created for Hack Club program Cont.d.
 
-## Features
+## Sections
 
 - **About** .
 - **Skills**
