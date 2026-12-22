@@ -1,17 +1,11 @@
 # MsOS
 
 [MsOS](https://msdatahub58.github.io/MsOS/) is a WebOS Portfolio
-Written in HTML+Javascript+CSS
+created for HC Program Cont.d with HTML+Javascript+CSS
 
 
 **MsOS** is a remake of [this](https://github.com/NexnBased/LittleOS-Portfolio-WebOS) created for Hack Club program Cont.d.
 
-## Sections
-
-- **About** .
-- **Skills**
-- **Projects**
-- **Contact**
 
 ## Project Structure
 
@@ -24,11 +18,6 @@ Nature/
 
 ```
 
-##  Built With
-
-- **HTML5** 
-- **CSS3** 
-- **Javascript**
 
 ##  Running Locally
 
@@ -42,6 +31,5 @@ Nature/
 
 **Saad Khursheed (Shabi)**  
 - GitHub: [@MSDataHub58](https://github.com/MSDataHub58)  
-- Location: Islamabad, Pakistan  
 
 ---
