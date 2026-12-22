@@ -25,11 +25,11 @@ Nature/
    ```bash
    git clone https://github.com/MSDataHub58/MsOS.git
    ```
-2. Open `index.html` directly in any modern web browser (or use VS Code **Live Server**).
+2. Open `index.html` directly in any modern web browser or use VS Code **Live Server**.
 
 ##  Author
 
-**Saad Khursheed (Shabi)**  
+**Shabi**  
 - GitHub: [@MSDataHub58](https://github.com/MSDataHub58)  
 
 ---
